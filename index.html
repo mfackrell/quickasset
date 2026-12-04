@@ -625,7 +625,7 @@
         <div class="header-cta">
           <div class="pill">
             <div class="pill-dot" aria-hidden="true"></div>
-            Live on Stripe Connect
+            Payment activation on hold
           </div>
         </div>
       </header>
@@ -661,7 +661,7 @@
               class="btn btn-primary"
               onclick="window.va('event', 'Signup_Click', { location: 'hero_primary' })"
             >
-              Create My Payment Link
+              View Seller Status
             </a>
 
             <a
@@ -683,8 +683,8 @@
         </section>
 
         <section class="mt-8 rounded-[24px] border border-white/10 bg-white/[0.03] px-6 py-5 text-center" aria-label="Early access">
-          <p class="text-sm font-medium text-slate-200">New payment activation is on hold pending Stripe review.</p>
-          <p class="mt-2 text-xs text-slate-500">Explore the product demo while we prepare the updated release. The demo does not process a payment.</p>
+          <p class="text-sm font-medium text-slate-200">New seller enrollment, uploads and payment-link creation are on hold pending Stripe review and verified compliance controls.</p>
+          <p class="mt-2 text-xs text-slate-500">Explore the product demo while we prepare the updated release. The demo does not process a payment or send an email. Read our <a class="underline" href="/acceptable-use">Acceptable Use &amp; Seller Requirements</a> or <a class="underline" href="/contact#report-content">report suspected prohibited content</a>.</p>
         </section>
 
         <section id="how-it-works" class="mt-10 scroll-mt-8" aria-label="How QuickAsset works">
@@ -710,10 +710,11 @@
               <p class="mt-2 text-sm leading-6 text-slate-400">Send it in DMs, email, social, or your website.</p>
             </article>
           </div>
-          <p class="mt-5 text-center text-xs text-slate-500">Digital file delivery is instant after successful payment.</p>
+          <p class="mt-5 text-center text-xs text-slate-500">The intended purchase flow delivers an authorized digital file after successful payment; new transactions are not enabled.</p>
         </section>
 
         <section id="interactive-demo" class="app-container" aria-label="Interactive product demo">
+          <p class="text-center text-sm text-slate-300">Interactive simulation — no actual uploads, Stripe connection, payments or emails.</p>
           <div class="demo-shell">
             <div id="app-wrapper" class="relative w-full">
 
@@ -857,7 +858,7 @@
                       </div>
                     </div>
 
-                    <h2 class="text-xl font-bold mb-1 text-white">It's Live.</h2>
+                    <h2 class="text-xl font-bold mb-1 text-white">Demo link ready.</h2>
 
                     <div class="w-full bg-[#0f172a] border border-slate-700 rounded-full p-1 pl-4 flex items-center justify-between gap-2 mb-4 mt-4 shadow-lg max-w-sm">
                       <code class="text-xs font-mono text-slate-300 truncate">/sample-buy</code>
@@ -933,7 +934,7 @@
                     </form>
 
                     <p class="text-center text-[10px] text-slate-500 mt-4">
-                      Receipt emailed after payment. Processed by Stripe.
+                      Simulated receipt only — no payment or email is sent.
                     </p>
                   </div>
                 </div>
@@ -986,7 +987,7 @@
           checklists, SOPs, templates, presets, mini-guides, and past client deliverables.
           Instead of spinning up a whole store, you get a dead-simple
           <strong>“upload → link → get paid”</strong> flow that rides on Stripe Checkout and sends buyers
-          straight to a secure download page and email receipt.
+          a download link and email receipt. Historically these were direct Blob URLs; private purchase-verified delivery is planned and must be verified before new sales.
         </p>
       </section>
 
@@ -1002,6 +1003,8 @@
           <a href="/privacy" class="underline hover:text-sky-400 transition">Privacy</a>
           <a href="/terms" class="underline hover:text-sky-400 transition">Terms</a>
           <a href="/refunds" class="underline hover:text-sky-400 transition">Refunds</a>
+          <a href="/acceptable-use" class="underline hover:text-sky-400 transition">Acceptable Use</a>
+          <a href="/contact#report-content" class="underline hover:text-sky-400 transition">Report Content</a>
           <a href="/contact" class="underline hover:text-sky-400 transition">Contact</a>
         </div>
       </footer>
